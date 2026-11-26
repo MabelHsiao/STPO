@@ -1,0 +1,43 @@
+case,initial_high,method,solver,presolve,cost_scale,stage,status,message,primal,dual,gap,nodes,sec
+buffer_0,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2400.0,-2400.0,0.0,3.0,0.24165659800019057
+buffer_0,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6663.206833333334,6663.206833333334,0.0,1.0,0.0888167580001209
+buffer_0,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2400.0,-2400.0,0.0,1.0,0.08904803699988406
+buffer_0,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6663.206833333333,6663.206833333333,0.0,1.0,0.03517858399982288
+buffer_108,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2399.999999999995,-2399.999999999995,0.0,1.0,0.15107097600002817
+buffer_108,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6663.206833333334,6663.206833333334,0.0,1.0,0.017002326999772777
+buffer_108,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2400.0,-2400.0,0.0,1.0,0.06497111799990307
+buffer_108,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6663.206833333332,6663.206833333332,0.0,1.0,0.03520823799999562
+buffer_109,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2398.9999999999986,-2398.9999999999986,0.0,1.0,0.1559825809999893
+buffer_109,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6733.650666666666,6733.650666666666,0.0,1.0,0.03564390400015327
+buffer_109,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2399.0,-2399.0,0.0,1.0,0.10404922100042313
+buffer_109,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6733.650666666666,6733.650666666666,0.0,1.0,0.015419084999848565
+buffer_157,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2399.0,-2399.0,0.0,1.0,0.11082479199967565
+buffer_157,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6733.650666666666,6733.650666666666,0.0,1.0,0.028752197999892815
+buffer_157,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2399.0,-2399.0,0.0,1.0,0.01567697300015425
+buffer_157,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6733.650666666666,6733.650666666666,0.0,1.0,0.015424452999923233
+buffer_158,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2387.999999999996,-2387.9999999999973,5.71290641817167e-16,1.0,0.331675006000296
+buffer_158,5,M3,highs,False,1,2,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,0.050732161000269116
+buffer_158,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2388.0000000000005,-2388.0000000000005,0.0,1.0,0.05070722299979025
+buffer_158,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6836.000666666667,6836.000666666667,0.0,1.0,0.016746151999996073
+buffer_217,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2387.9999999999977,-2387.999999999999,5.712906418171665e-16,1.0,0.10725382700002228
+buffer_217,5,M3,highs,False,1,2,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,0.06135370199990575
+buffer_217,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2388.0,-2388.0,0.0,1.0,0.043611578999843914
+buffer_217,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6836.000666666667,6836.000666666667,0.0,1.0,0.01198468500024319
+buffer_218,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2238.0,-2238.0,0.0,1.0,0.13853164100009963
+buffer_218,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7014.039833333333,7014.039833333333,0.0,1.0,0.043079761999706534
+buffer_218,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2238.0,-2238.0,0.0,1.0,0.054996167000354035
+buffer_218,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7014.039833333333,7014.039833333333,0.0,1.0,0.016174746000160667
+buffer_261,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2238.0,-2238.0,0.0,1.0,0.26078862100030165
+buffer_261,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7014.039833333333,7014.039833333333,0.0,1.0,0.035646848999931535
+buffer_261,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2238.0,-2238.0,0.0,1.0,0.030874852999659197
+buffer_261,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7014.039833333333,7014.039833333333,0.0,1.0,0.013142100000095525
+buffer_262,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2211.9999999999786,-2211.9999999999786,0.0,1.0,0.20887412499996572
+buffer_262,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7116.389833333334,7116.389833333334,0.0,1.0,0.029123516000254313
+buffer_262,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2212.0,-2212.0,0.0,1.0,0.007437530000061088
+buffer_262,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7116.389833333333,7116.389833333333,0.0,1.0,0.012268003999906796
+buffer_446,5,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2212.0,-2212.0,0.0,1.0,0.11023755199994412
+buffer_446,5,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7116.389833333334,7116.389833333334,0.0,1.0,0.010969408000164549
+buffer_446,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2212.0,-2212.0,0.0,1.0,0.0026850730000660405
+buffer_446,5,M6,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),7116.389833333333,7116.389833333333,0.0,1.0,0.004203851000056602
+buffer_447,5,M3,highs,False,1,1,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,0.002709549999963201
+buffer_447,5,M6,highs,False,1,1,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,0.0010724650001066038

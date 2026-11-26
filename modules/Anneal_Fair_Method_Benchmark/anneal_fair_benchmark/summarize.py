@@ -1,0 +1,12 @@
+import pandas as pd,numpy as np
+from pathlib import Path
+R=Path(__file__).resolve().parent
+x=pd.read_csv(R/'exact_runs.csv',dtype={'pattern':str}); y=pd.read_csv(R/'heuristic_runs.csv',dtype={'pattern':str}); cases=['core','tight_60','loose_180','scaled_42','scaled_56','orders_500_m12','orders_1000_m24'];rows=[]
+assert len(x)==63 and len(y)==217
+for idx,c in enumerate(cases,1):
+ a=x[(x.instance==c)&(x.method=='Aggregated path MILP')];b=x[(x.instance==c)&(x.method=='Ungrouped path MILP')];z=x[(x.instance==c)&(x.method=='TECS-B&B')];g=y[(y.instance==c)&(y.method=='NSGA-II')];e=y[(y.instance==c)&(y.method=='EDD')].iloc[0];p=a.iloc[0];optm=p.moves;optc=p.cost
+ assert len(a)==len(b)==len(z)==3 and len(g)==30 and g.verified.all() and a.proven.all() and b.proven.all() and a.verified.all() and b.verified.all() and z.verified.all() and e.verified
+ assert (a.moves==optm).all() and np.allclose(a.cost,optc,atol=1e-6,rtol=0) and (b.moves==optm).all() and np.allclose(b.cost,optc,atol=1e-6,rtol=0)
+ gm=g[g.moves==optm];hits=(np.abs(gm.cost-optc)<1e-5).sum()
+ rows.append(dict(instance='I'+str(idx),case=c,machines=int(p.machines),batches=int(p.batches),optimal_moves=int(optm),optimal_cost=optc,edd_moves=int(e.moves),edd_cost=e.cost,edd_moves_gain_pct=(optm/e.moves-1)*100,edd_cost_saving_pct=(1-optc/e.cost)*100,nsga_feasible=len(g),nsga_mean_moves=g.moves.mean(),nsga_sd_moves=g.moves.std(ddof=1),nsga_mean_moves_gap_pct=(1-g.moves.mean()/optm)*100,nsga_best_moves=g.moves.max(),nsga_moves_hits=len(gm),nsga_lex_hits=hits,nsga_mean_cost_at_opt_moves=gm.cost.mean(),nsga_best_cost_at_opt_moves=gm.cost.min(),nsga_cost_gap_at_opt_moves_pct=(gm.cost.mean()/optc-1)*100,nsga_median_search_sec=g.seconds.median(),bnb_moves=int(z.moves.iloc[0]),bnb_cost=z.cost.iloc[0],bnb_moves_gap_pct=(1-z.moves.iloc[0]/optm)*100,bnb_decoder_proof=bool(z.proven_decoder.iloc[0]),bnb_median_wall_sec=z.wall_sec.median(),bnb_median_search_sec=z.search_sec.median(),grouped_int_vars=int(p.integer_vars),ungrouped_int_vars=int(b.integer_vars.iloc[0]),integer_reduction_pct=(1-p.integer_vars/b.integer_vars.iloc[0])*100,grouped_median_wall_sec=a.wall_sec.median(),ungrouped_median_wall_sec=b.wall_sec.median(),grouped_median_solver_sec=(a.moves_sec+a.cost_sec).median(),ungrouped_median_solver_sec=(b.moves_sec+b.cost_sec).median(),grouped_speedup=b.wall_sec.median()/a.wall_sec.median()))
+pd.DataFrame(rows).to_csv(R/'comparison_summary.csv',index=False)

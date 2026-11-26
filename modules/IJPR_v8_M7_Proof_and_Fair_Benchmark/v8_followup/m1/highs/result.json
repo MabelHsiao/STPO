@@ -1,0 +1,19 @@
+{
+  "case": "I7",
+  "machines": 24,
+  "batches": 156,
+  "integer_vars": 27049,
+  "assignment_vars": 25536,
+  "state_arcs": 35,
+  "positions": 9,
+  "build_sec": 0.11830839800040849,
+  "status_cost": 1,
+  "cost_sec": 60.16834034199928,
+  "moves": 12450,
+  "cost_inc": null,
+  "cost_bound": null,
+  "solver": "highs",
+  "budget": 60.0,
+  "wall_sec": 60.289912764999826,
+  "fixed_W": 12450
+}

@@ -1,0 +1,8 @@
+action: solve
+cases: [I3]
+models: [M7]
+solvers: [highs]
+limit_seconds: 20
+presolve: false
+ablation: false
+output_dir: runs/i3_recovery

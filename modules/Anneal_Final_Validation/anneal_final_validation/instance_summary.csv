@@ -1,0 +1,7 @@
+case,scenario,seed,machines,batches,wafers,foups,ready_lots,pending_wafers,historical_pilot_wafers,partial_batches,min_batch,max_batch,batch_cv,capacity_verified
+homogeneous_120_s301,homogeneous,301,5,20,3000,120,144,0,0,0,150,150,0.0,True
+empirical_120_s301,empirical,301,5,21,3023,121,151,0,0,2,25,150,0.18479695952638767,True
+heterogeneous_120_s301,heterogeneous,301,5,22,2646,107,138,322,32,18,50,150,0.1900648235198884,True
+homogeneous_144_s302,homogeneous,302,6,24,3600,144,172,0,0,0,150,150,0.0,True
+empirical_144_s302,empirical,302,6,26,3621,146,173,0,0,6,25,150,0.23840746239839639,True
+heterogeneous_144_s302,heterogeneous,302,6,27,3236,131,167,322,42,22,25,150,0.21697850299516688,True

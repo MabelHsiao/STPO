@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "threads": 1,
+  "seed": 0,
+  "relative_gap": 0,
+  "absolute_gap": 0,
+  "solver": "HiGHS via SciPy",
+  "source_m1_sha256": "5c3584e1d19717a400aed5fb02d6a8d84f6f488ff4ed99f20390a64a7512aa91",
+  "timing_caution": "Some experiments ran concurrently as independent single-thread processes on a shared runtime. Wall times are descriptive, not controlled isolated timing measurements."
+}

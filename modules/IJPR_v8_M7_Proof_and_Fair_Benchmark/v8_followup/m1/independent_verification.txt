@@ -1,0 +1,1 @@
+I7 CBC fixed-W incumbent: verified 156 batches; W=12450; cost numerator=220716841250; NTD=36786.14020833333. All deadlines, family, thermal timing, fleet work-conservation and batch coverage verified. This does not prove the M1 solver bound is closed.

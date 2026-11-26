@@ -1,0 +1,9 @@
+case,initial_high,method,solver,presolve,cost_scale,stage,status,message,primal,dual,gap,nodes,sec
+homogeneous_120_s301,5,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2550.0,-2550.0,0.0,1.0,0.009662340000090808
+homogeneous_120_s301,5,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5261.201166666667,5261.201166666667,0.0,1.0,0.02632972100002462
+homogeneous_120_s301,5,M6,highs,True,24000,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2550.0,-2550.0,0.0,1.0,0.00847462199999427
+homogeneous_120_s301,5,M6,highs,True,24000,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),5261.201166666667,5261.201166666667,0.0,1.0,0.025442155000064304
+homogeneous_120_s301,5,M6,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2550.0,-2550.0,0.0,1.0,0.03225377199999002
+homogeneous_120_s301,5,M6,highs,False,1,2,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,0.005334212999969168
+homogeneous_120_s301,5,M6,highs,False,24000,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2550.0,-2550.0,0.0,1.0,0.031830723999974
+homogeneous_120_s301,5,M6,highs,False,24000,2,2,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,0.005754085000035047

@@ -1,0 +1,16 @@
+{
+  "scipy": "1.17.0",
+  "highs": "1.8.0",
+  "defaults": {
+    "mip_feasibility_tolerance": 1e-06,
+    "primal_feasibility_tolerance": 1e-07,
+    "dual_feasibility_tolerance": 1e-07,
+    "mip_abs_gap": 1e-06
+  },
+  "presolve": false,
+  "threads": 1,
+  "random_seed": 0,
+  "mip_rel_gap": 0,
+  "mip_abs_gap": 0,
+  "time_limit_sec": 30
+}

@@ -1,0 +1,2 @@
+case,machines,batches,integer_vars,assignment_vars,state_arcs,positions,build_sec,status_moves,moves_sec,moves_inc,moves_bound,solver,budget,wall_sec,error,ref_moves,ref_cost,bounds_agree,matches_reference
+I7,24,156,27049,25536,35,9,0.14862699500008603,1,60.0847744780001,,,highs,60.0,60.23653987900002,,12450.0,36786.14020833333,False,False

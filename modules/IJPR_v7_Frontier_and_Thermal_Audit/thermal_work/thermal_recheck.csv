@@ -1,0 +1,3 @@
+case,machines,batches,paths,slots,groups,original_assign_vars,grouped_assign_vars,integer_vars,build_sec,status_moves,moves_sec,moves_inc,moves_bound,status_cost,cost_sec,moves,cost_inc,cost_bound,cost,gap_moves,gap_cost,min_slack,makespan,verified,solver,presolve,error
+thermal_300_3,40,224,152,32,174,2816,2282,305,0.012442487000043911,0,0.9513276040001983,19338.0,-19338.0,0,0.7236525610001081,19338,49605.39016666667,49605.39016666667,49605.390166666664,0.0,0.0,9,1943,True,highs,False,
+thermal_300_3,40,224,152,32,174,2816,2282,305,0.009283769999910874,0,0.9534286899997824,19338.0,-19338.0,0,1.955855985999733,19338,49531.61645833333,49531.61645833333,49531.61645833333,0.0,0.0,9,1943,True,cbc,True,

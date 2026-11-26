@@ -1,0 +1,5 @@
+case,method,solver,initial_high,presolve,cost_scale,reference_moves,reference_cost,moves,cost,verified,matches_reference,bounds_agree,wall_sec,integer_vars,error
+large_56_2_hom,M3,cbc,10,True,1,4950,13289.262166666667,4950,13289.262166666667,True,True,True,0.7626846680000199,374,
+large_56_2_hom,M3,cbc,10,True,24000,4950,13289.262166666667,4950,13289.262166666667,True,True,True,0.732054805999951,374,
+large_56_2_hom,M3,cbc,10,False,1,4950,13289.262166666667,4950,13289.262166666667,True,True,True,0.48870465400000285,374,
+large_56_2_hom,M3,cbc,10,False,24000,4950,13289.262166666667,4950,13289.262166666667,True,True,True,0.5220426280000083,374,

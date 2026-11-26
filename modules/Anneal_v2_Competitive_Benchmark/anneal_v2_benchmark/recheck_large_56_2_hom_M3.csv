@@ -1,0 +1,2 @@
+case,machines,batches,paths,slots,groups,original_assign_vars,grouped_assign_vars,integer_vars,build_sec,status_moves,moves_sec,moves_inc,moves_bound,status_cost,cost_sec,moves,cost_inc,cost_bound,cost,gap_moves,gap_cost,min_slack,makespan,verified,wall_sec
+large_56_2_hom,10,56,106,28,13,638,161,374,0.005610963999060914,0,0.44605889599915827,4950.0,-4950.0,0,0.010570520000328543,4950,13289.262166666666,13289.262166666666,13289.262166666667,0.0,0.0,50,2171,True,0.4635660679996363

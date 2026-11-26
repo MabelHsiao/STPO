@@ -1,0 +1,14 @@
+# Descriptive frozen constants; not adjustable by the launcher.
+processing_minutes: 338
+cooling_minutes: 103
+heating_minutes: 40
+daily_cutoff_minutes: 1440
+initial_family: 0
+family_encoding: {0: high_temperature, 1: low_temperature}
+power_kw: {processing: 9.75, cooling: 2.0, heating: 27.0}
+tariff_ntd_per_kwh:
+  - {start_minute: 0, end_minute: 540, rate: 2.18}
+  - {start_minute: 540, end_minute: 960, rate: 5.02}
+  - {start_minute: 960, end_minute: 1320, rate: 8.05}
+  - {start_minute: 1320, end_minute: 1440, rate: 5.02}
+solver: {threads: 1, highs_seed: 0, cbc_seed: 1, relative_gap: 0, absolute_gap: 0}

@@ -1,0 +1,12 @@
+case,initial_high,suite,moves,cost
+buffer_0,5,benchmark,2400.0,6663.206833
+buffer_108,5,benchmark,2400.0,6663.206833
+buffer_109,5,benchmark,2399.0,6733.650667
+buffer_157,5,benchmark,2399.0,6733.650667
+buffer_158,5,benchmark,2388.0,6836.000667
+buffer_217,5,benchmark,2388.0,6836.000667
+buffer_218,5,benchmark,2238.0,7014.039833
+buffer_261,5,benchmark,2238.0,7014.039833
+buffer_262,5,benchmark,2212.0,7116.389833
+buffer_446,5,benchmark,2212.0,7116.389833
+buffer_447,5,benchmark,,

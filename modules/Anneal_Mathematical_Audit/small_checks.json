@@ -1,0 +1,9 @@
+{
+  "P1_candidate_path_tuples": 9972,
+  "P1_configurations": 180,
+  "P2_P3_cases": 600,
+  "P2_P3_feasible_cases": 280,
+  "P2_P3_permutations_checked": 80322,
+  "P4_transport_LP_cases": 150,
+  "P5_constructive_cases": 1936
+}

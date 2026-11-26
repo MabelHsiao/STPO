@@ -1,0 +1,2 @@
+case,stage,status,message,primal,dual,gap,nodes,solve_sec
+I7,1,1,Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None),,,,,60.081063189999895

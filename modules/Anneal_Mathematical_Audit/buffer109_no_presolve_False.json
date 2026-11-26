@@ -1,0 +1,23 @@
+{
+  "case": "core_input",
+  "machines": 5,
+  "batches": 28,
+  "paths": 96,
+  "slots": 27,
+  "groups": 15,
+  "original_assign_vars": 279,
+  "grouped_assign_vars": 168,
+  "integer_vars": 193,
+  "build_sec": 0.0029181999998399988,
+  "status_moves": 0,
+  "moves_sec": 0.28189529400151514,
+  "status_cost": 0,
+  "cost_sec": 0.05763720700088015,
+  "moves": 2399,
+  "cost": 6733.650666666666,
+  "gap_moves": 0.0,
+  "gap_cost": 0.0,
+  "min_slack": 157,
+  "makespan": 2171,
+  "verified": true
+}

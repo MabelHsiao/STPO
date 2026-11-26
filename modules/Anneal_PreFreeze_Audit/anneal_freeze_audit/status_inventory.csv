@@ -1,0 +1,9 @@
+source,runs,optimal_status,infeasible_status,timeout_status,other,verified_records
+anneal_doe/results.csv,230,216,14,0,0,216
+anneal_doe/cross_policy_results.csv,20,20,0,0,0,20
+anneal_throughput_loss/results.csv,94,94,0,0,0,94
+anneal_final_ablation/results.csv,35,32,0,3,0,32
+anneal_final_validation/benchmark.csv,90,90,0,0,0,90
+anneal_final_validation/cooling.csv,42,42,0,0,0,42
+anneal_math_audit/frontier_path_endpoints_no_presolve.csv,11,10,1,0,0,10
+anneal_freeze_audit/energy_sensitivity.csv,7,7,0,0,0,7

@@ -1,0 +1,9 @@
+# Run one core case; seconds per optimisation stage, not total runtime.
+action: solve
+cases: [I1]
+models: [M7]
+solvers: [highs]
+limit_seconds: 20
+presolve: true
+ablation: false
+output_dir: runs/i1

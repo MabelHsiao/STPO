@@ -1,0 +1,9 @@
+case,initial_high,method,solver,presolve,cost_scale,stage,status,message,primal,dual,gap,nodes,sec
+large_56_2_hom,10,M3,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4499.999999999998,-4499.999999999998,0.0,18,0.9255197259999477
+large_56_2_hom,10,M3,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13315.03783333019,13315.03783333019,0.0,36,0.6585076450000997
+large_56_2_hom,10,M3,highs,True,24000,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4499.999999999998,-4499.999999999998,0.0,18,0.9220652750000227
+large_56_2_hom,10,M3,highs,True,24000,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13315.037833333334,13315.037833333334,0.0,1,0.5442523940000683
+large_56_2_hom,10,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.3359840330000452
+large_56_2_hom,10,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.009650102000023253
+large_56_2_hom,10,M3,highs,False,24000,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.33299633299998277
+large_56_2_hom,10,M3,highs,False,24000,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666667,13289.262166666667,0.0,1,0.008669253999983084

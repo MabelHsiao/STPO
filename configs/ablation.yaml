@@ -1,0 +1,17 @@
+action: solve
+cases:
+- I1
+- I2
+- I3
+- I4
+- I5
+- I6
+- I7
+models:
+- M7
+solvers:
+- cbc
+limit_seconds: 20
+presolve: true
+ablation: true
+output_dir: runs/ablation

@@ -1,0 +1,3 @@
+    PID ELAPSED STAT CMD
+   1402     212 R    python -u run_m1.py 600 highs I5 I6 I7
+Run interrupted externally before completion; 600 s stage budget was not exhausted. No final solver status, incumbent, or bound for I7 from this run is available.

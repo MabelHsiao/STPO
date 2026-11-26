@@ -1,0 +1,24 @@
+{
+  "archive_cases": 12,
+  "archive_tighter": 2,
+  "original_grid_constructive": 1936,
+  "general_constructive": 10000,
+  "general_constructive_modes": {
+    "no_loss": 2545,
+    "loss": 7455,
+    "zero_low": 1263,
+    "threshold_equality": 91,
+    "c_equals_p": 412,
+    "max_low": 1294
+  },
+  "independent_closed_form_exact": 300,
+  "exact_loss_cases": 134,
+  "exact_threshold_equality": 29,
+  "random_bound_cases": 1500,
+  "random_feasible": 951,
+  "random_infeasible": 549,
+  "infeasible_certified_by_bound": 407,
+  "random_feasible_tighter": 273,
+  "random_feasible_both_transitions_exceed_residual_mixed": 300,
+  "max_random_bound_tightening": 125
+}

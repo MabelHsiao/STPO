@@ -1,0 +1,28 @@
+archive,member,reason
+Anneal_Pirun_DOE.zip,anneal_doe/cross.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+Anneal_Pirun_DOE.zip,anneal_doe/run.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+Anneal_PreFreeze_Audit.zip,anneal_freeze_audit/verify_doe.py,depends on private or external archive layout; original audit records retained
+Anneal_PreFreeze_Audit.zip,anneal_freeze_audit/audit.py,legacy raw-source dependency or hard-coded path
+Anneal_v2_Competitive_Benchmark.zip,anneal_v2_benchmark/prepare.py,legacy raw-source dependency or hard-coded path
+IJPR_Numerical_Audit_v6.zip,certification/run.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Extended_Experiments.zip,IJPR_v7_Extended_Experiments/equal_time.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Extended_Experiments.zip,IJPR_v7_Extended_Experiments/m1_600.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Extended_Experiments.zip,IJPR_v7_Extended_Experiments/m1_60_I7.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Extended_Experiments.zip,IJPR_v7_Extended_Experiments/scale.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Extended_Experiments.zip,IJPR_v7_Extended_Experiments/scale_more.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Extended_Experiments.zip,IJPR_v7_Extended_Experiments/thermal.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Frontier_and_Thermal_Audit.zip,highs.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Frontier_and_Thermal_Audit.zip,cbc.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Frontier_and_Thermal_Audit.zip,thermal_work/thermal.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v7_Frontier_and_Thermal_Audit.zip,thermal_work/recheck.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/equal/heuristics_timed,binary or nonstandard format; author review
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/equal/I7.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/equal/exact.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/equal/I6.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/equal/I5.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/m1/highs.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/m1/cbc.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/thermal/recheck.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/thermal/mixed.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_Proof_and_Fair_Benchmark.zip,v8_followup/thermal/run.log,historical raw log withheld pending review of paths and identifiers; structured records retained
+IJPR_v8_M7_TOU_Validation.zip,v8_study/core.log,historical raw log withheld pending review of paths and identifiers; structured records retained

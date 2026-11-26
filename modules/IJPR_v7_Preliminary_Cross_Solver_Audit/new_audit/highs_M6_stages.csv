@@ -1,0 +1,15 @@
+case,initial_high,method,solver,presolve,cost_scale,stage,status,message,primal,dual,gap,nodes,sec
+I1,5,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2400.0,-2400.0,0.0,1,0.19535953199999767
+I1,5,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6663.206833333334,6663.206833333334,0.0,1,0.02197151100000383
+I2,5,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2400.0,-2400.0,0.0,1,0.08484954800002242
+I2,5,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6663.206833333334,6663.20683333333,5.459801711230655e-16,1,0.04061845300003597
+I3,5,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-2550.0,-2550.0,0.0,1,0.08685784300001842
+I3,5,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),6549.0315,6549.031499999999,0.0,1,0.02790875200003029
+I4,8,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-3900.0,-3900.0,0.0,1,0.019473887999993167
+I4,8,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),10016.329541666668,10016.329541666666,0.0,1,0.09555031499996858
+I5,10,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.045917554000027394
+I5,10,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666667,0.0,1,0.009861462000003485
+I6,12,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-6150.0,-6150.0,0.0,1,0.06335071999995989
+I6,12,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),18495.156041666665,18495.156041666665,0.0,1,0.013964520999991237
+I7,24,M6,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-12450.000000000005,-12450.000000000005,0.0,1,0.1411641010000153
+I7,24,M6,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),36786.14020833333,36786.14020833333,0.0,1,0.017266615000039565

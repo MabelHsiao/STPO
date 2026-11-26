@@ -1,0 +1,2 @@
+case,machines,batches,paths,slots,groups,original_assign_vars,grouped_assign_vars,integer_vars,build_sec,status_moves,moves_sec,moves_inc,moves_bound,wall_sec,budget,method,within_budget,proven,lex_hit
+I7,24,156,96,27,156,2032,2032,2225,0.007489333000194165,1,1.84862393100002,,,1.856197150000071,2.0,M2,True,False,False

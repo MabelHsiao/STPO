@@ -1,0 +1,9 @@
+case,initial_high,method,solver,presolve,cost_scale,stage,status,message,primal,dual,gap,nodes,sec
+homogeneous_120_s301,5,M6,cbc,True,1,1,0,CBC status=0 secondary=0,-2550.0,-2550.0,0.0,0,0.014824737000026289
+homogeneous_120_s301,5,M6,cbc,True,1,2,0,CBC status=0 secondary=0,5261.201166666666,5261.201166666666,0.0,2,0.12539683400001422
+homogeneous_120_s301,5,M6,cbc,True,24000,1,0,CBC status=0 secondary=0,-2550.0,-2550.0,0.0,0,0.01303288799999791
+homogeneous_120_s301,5,M6,cbc,True,24000,2,0,CBC status=0 secondary=0,5261.201166666666,5261.201166666667,2.3602280039928237e-16,2,0.1974865749999708
+homogeneous_120_s301,5,M6,cbc,False,1,1,0,CBC status=0 secondary=0,-2550.0,-2550.0,0.0,0,0.007150980000005802
+homogeneous_120_s301,5,M6,cbc,False,1,2,0,CBC status=0 secondary=0,5261.201166666667,5261.201166666666,1.7286826201119312e-16,0,0.1855315009999572
+homogeneous_120_s301,5,M6,cbc,False,24000,1,0,CBC status=0 secondary=0,-2550.0,-2550.0,0.0,0,0.006971900999985792
+homogeneous_120_s301,5,M6,cbc,False,24000,2,0,CBC status=0 secondary=0,5261.201166666667,5261.201166666667,0.0,2,0.20016235499997492

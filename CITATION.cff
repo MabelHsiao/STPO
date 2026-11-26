@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript; publication details and archival DOI are pending."
+title: "Throughput-first Scheduling of Semiconductor Annealing Furnaces under Queue-time Constraints and Time-of-use Electricity Pricing: A Structure-exploiting Exact Approach"
+type: software
+authors:
+  - family-names: Hsiao
+    given-names: Hsiu-Hui
+    orcid: "https://orcid.org/0009-0004-2966-9661"
+  - family-names: Ke
+    given-names: Ren-Yin
+  - family-names: Wang
+    given-names: Kung-Jeng
+    orcid: "https://orcid.org/0000-0002-5404-5023"
+version: "0.1.0-rc1"

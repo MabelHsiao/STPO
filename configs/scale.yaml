@@ -1,0 +1,41 @@
+action: solve
+cases:
+- large_448_1_het
+- large_448_2_het
+- large_448_3_het
+- large_448_4_het
+- large_448_5_het
+- large_448_1_hom
+- large_448_2_hom
+- large_448_3_hom
+- large_448_4_hom
+- large_448_5_hom
+- large_896_1_het
+- large_896_2_het
+- large_896_3_het
+- large_896_4_het
+- large_896_5_het
+- large_896_1_hom
+- large_896_2_hom
+- large_896_3_hom
+- large_896_4_hom
+- large_896_5_hom
+- large_1792_1_het
+- large_1792_2_het
+- large_1792_3_het
+- large_1792_4_het
+- large_1792_5_het
+- large_1792_1_hom
+- large_1792_2_hom
+- large_1792_3_hom
+- large_1792_4_hom
+- large_1792_5_hom
+models:
+- M6
+- M7
+solvers:
+- highs
+limit_seconds: 15
+presolve: true
+ablation: false
+output_dir: runs/scale

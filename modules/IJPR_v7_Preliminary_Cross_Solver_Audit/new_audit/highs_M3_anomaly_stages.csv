@@ -1,0 +1,21 @@
+case,initial_high,method,solver,presolve,cost_scale,stage,status,message,primal,dual,gap,nodes,sec
+large_56_1_hom,10,M3,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.4053748089999658
+large_56_1_hom,10,M3,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.022333093999975517
+large_56_1_hom,10,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.21077887200004852
+large_56_1_hom,10,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.007797443000015392
+large_56_2_hom,10,M3,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4499.999999999998,-4499.999999999998,0.0,18,0.9671089920000213
+large_56_2_hom,10,M3,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13315.03783333019,13315.03783333019,0.0,36,0.6621013989999938
+large_56_2_hom,10,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.3248150439999904
+large_56_2_hom,10,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.008743067000011706
+large_56_3_hom,10,M3,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4800.0,-4800.0,0.0,1,0.11374339299999292
+large_56_3_hom,10,M3,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13467.301333333333,13467.30133333314,1.4317113132281648e-14,1,0.20800948599998037
+large_56_3_hom,10,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4799.999999999998,-4799.999999999998,0.0,1,0.16717762100000755
+large_56_3_hom,10,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13467.301333333333,13467.301333333333,0.0,1,0.295828465999989
+large_56_4_hom,10,M3,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.3343875790000084
+large_56_4_hom,10,M3,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.0270250950000559
+large_56_4_hom,10,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.305527982000001
+large_56_4_hom,10,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.010227331000010054
+large_56_5_hom,10,M3,highs,True,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.22340616100001398
+large_56_5_hom,10,M3,highs,True,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.026156016000015825
+large_56_5_hom,10,M3,highs,False,1,1,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),-4950.0,-4950.0,0.0,1,0.36361394900001187
+large_56_5_hom,10,M3,highs,False,1,2,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),13289.262166666666,13289.262166666666,0.0,1,0.00885758699996586

@@ -1,0 +1,5 @@
+case,method,solver,initial_high,presolve,cost_scale,reference_moves,reference_cost,moves,cost,verified,matches_reference,bounds_agree,wall_sec,integer_vars,error
+homogeneous_120_s301,M6,cbc,5,True,1,2550,5261.201166666667,2550,5261.201166666667,True,True,True,0.1457521209999868,91,
+homogeneous_120_s301,M6,cbc,5,True,24000,2550,5261.201166666667,2550,5261.201166666667,True,True,True,0.21454346400003033,91,
+homogeneous_120_s301,M6,cbc,5,False,1,2550,5261.201166666667,2550,5261.201166666667,True,True,True,0.1968405119999943,91,
+homogeneous_120_s301,M6,cbc,5,False,24000,2550,5261.201166666667,2550,5261.201166666667,True,True,True,0.21105204600002025,91,

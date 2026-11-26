@@ -1,0 +1,13 @@
+case,file,initial_high,moves,source
+industrial_H0,core_input.txt,0,2988.0,anneal_frontier/scenario_results.csv
+industrial_H1,core_input.txt,1,2988.0,anneal_frontier/scenario_results.csv
+industrial_H2,core_input.txt,2,2849.0,anneal_frontier/scenario_results.csv
+industrial_H3,core_input.txt,3,2700.0,anneal_frontier/scenario_results.csv
+industrial_H4,core_input.txt,4,2550.0,anneal_frontier/scenario_results.csv
+industrial_H5,core_input.txt,5,2400.0,anneal_frontier/scenario_results.csv
+empirical_120_s301,empirical_120_s301.txt,5,2550,anneal_final_validation/benchmark_summary.csv
+empirical_144_s302,empirical_144_s302.txt,6,2991,anneal_final_validation/benchmark_summary.csv
+heterogeneous_120_s301,heterogeneous_120_s301.txt,5,2175,anneal_final_validation/benchmark_summary.csv
+heterogeneous_144_s302,heterogeneous_144_s302.txt,6,2592,anneal_final_validation/benchmark_summary.csv
+homogeneous_120_s301,homogeneous_120_s301.txt,5,2550,anneal_final_validation/benchmark_summary.csv
+homogeneous_144_s302,homogeneous_144_s302.txt,6,3150,anneal_final_validation/benchmark_summary.csv

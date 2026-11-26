@@ -1,0 +1,9 @@
+{
+  "status": 1,
+  "message": "CBC status=1 secondary=4",
+  "scaled_primal": 882867365.0,
+  "scaled_dual": 881748446.0000002,
+  "gap": 0.0012673693063734004,
+  "nodes": 454,
+  "sec": 57.966171620999376
+}

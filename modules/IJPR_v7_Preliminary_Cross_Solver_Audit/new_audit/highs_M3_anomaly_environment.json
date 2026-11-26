@@ -1,0 +1,13 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "scipy": "1.17.0",
+  "highs": "1.8.0",
+  "cbc": "2.10.11",
+  "threads": 1,
+  "highs_seed": 0,
+  "cbc_seeds": 1,
+  "limit": 600,
+  "absolute_gap": 0,
+  "relative_gap": 0
+}

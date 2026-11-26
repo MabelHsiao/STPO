@@ -1,0 +1,22 @@
+{
+  "case": "I7",
+  "machines": 24,
+  "batches": 156,
+  "integer_vars": 27049,
+  "assignment_vars": 25536,
+  "state_arcs": 35,
+  "positions": 9,
+  "build_sec": 0.13573902899952373,
+  "status_cost": 1,
+  "cost_sec": 57.96717097599958,
+  "moves": 12450,
+  "cost_inc": 36786.14020833333,
+  "cost_bound": 36739.518583333345,
+  "stage2_verified": true,
+  "stage2_verified_moves": 12450,
+  "stage2_verified_cost": 36786.14020833338,
+  "solver": "cbc",
+  "budget": 60.0,
+  "wall_sec": 58.11069275400041,
+  "fixed_W": 12450
+}
