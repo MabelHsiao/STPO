@@ -2,7 +2,7 @@
 
 Research reproduction package for **Throughput-first Scheduling of Semiconductor Annealing Furnaces under Queue-time Constraints and Time-of-use Electricity Pricing: A Structure-exploiting Exact Approach**.
 
-Hsiu-Hui Hsiao, Ren-Yin Ke and Kung-Jeng Wang · Department of Industrial Management, National Taiwan University of Science and Technology, Taiwan.
+Hsiu-Hui Hsiao and Kung-Jeng Wang · Department of Industrial Management, National Taiwan University of Science and Technology, Taiwan.
 
 > **Release candidate — not yet a public archival release.** Source: v9.10 author-review repository archive; documentation aligned with manuscript v9.12. Before publication, the authors must approve data disclosure and licensing. No DOI or publication status is asserted. See [release checklist](docs/release-checklist.md).
 
